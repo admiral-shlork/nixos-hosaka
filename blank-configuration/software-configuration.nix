@@ -60,6 +60,7 @@
       antigravity-fhs
       appimage-run
       # audacity
+      pkgsUnstable.bitwarden-desktop
       brave
       pkgsUnstable.brave-origin
       brlaser
