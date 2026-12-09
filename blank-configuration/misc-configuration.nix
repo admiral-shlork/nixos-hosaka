@@ -30,10 +30,13 @@
 
   console.keyMap = "pl2";
 
+  programs.zsh.enable = true;
+
   users.users.whatever = {
     isNormalUser = true;
     description = "whatever";
     home = "/home/whatever";
+    shell = pkgs.zsh;
     extraGroups = [ "docker" "networkmanager" "wheel" "adbusers" ];
     packages = with pkgs; [ ];
   };
