@@ -1,5 +1,19 @@
 { config, lib, pkgs, pkgsUnstable, ... }:
 
+let
+  # Cherry Studio downloads its sherpa-onnx TTS/STT bindings at runtime and starts
+  # them in a utility process that only inherits LD_LIBRARY_PATH. Without this the
+  # binding cannot find libstdc++ and every local voice request fails.
+  cherryStudio = pkgs.symlinkJoin {
+    name = "cherry-studio-wrapped";
+    paths = [ pkgs.cherry-studio ];
+    nativeBuildInputs = [ pkgs.makeWrapper ];
+    postBuild = ''
+      wrapProgram $out/bin/cherry-studio \
+        --prefix LD_LIBRARY_PATH : ${lib.makeLibraryPath [ pkgs.stdenv.cc.cc.lib ]}
+    '';
+  };
+in
 {
   services = {
     xserver = {
@@ -66,7 +80,7 @@
       brlaser
       pkgsUnstable.calibre
       cheese
-      cherry-studio
+      cherryStudio
       chromium
       pkgsUnstable.dbeaver-bin
       dconf-editor
