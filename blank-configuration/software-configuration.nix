@@ -57,33 +57,30 @@
       aisleriot
       alsa-utils
       android-tools
-      antigravity-fhs
+      antigravity-ide-fhs
       appimage-run
       # audacity
       pkgsUnstable.bitwarden-desktop
       brave
       pkgsUnstable.brave-origin
       brlaser
-      calibre
-      chatbox
+      pkgsUnstable.calibre
       cheese
+      cherry-studio
       chromium
-      dbeaver-bin
+      pkgsUnstable.dbeaver-bin
       dconf-editor
       # deadbeef-with-plugins
-      # deluge-gtk
-      dino
       direnv
       discord
       docker
       dropbox
       easytag
-      element-desktop
       ffmpeg
       firefox-devedition
-      floorp-bin
-      fooyin
-      gajim
+      # floorp-bin
+      pkgsUnstable.fooyin
+      pkgsUnstable.gajim
       gcc
       pkgsUnstable.ghostty
       gimp
@@ -106,28 +103,28 @@
       # jetbrains.pycharm-community
       keepassxc
       kubectl
-      libreoffice
+      pkgsUnstable.libreoffice
       librewolf
       pkgsUnstable.lmstudio
       losslesscut-bin
-      lutris
+      pkgsUnstable.lutris
       mangohud
       # megasync
       mono
       pkgsUnstable.moonlight-qt
       nh
-      nicotine-plus
+      pkgsUnstable.nicotine-plus
       nodejs
       pkgsUnstable.obsidian
       pkgsUnstable.opencode
       pandoc
       # parsec-bin
       piper-tts
-      plezy
-      postman
+      pkgsUnstable.plezy
+      pkgsUnstable.postman
       proton-vpn
       python3
-      remmina
+      pkgsUnstable.remmina
       signal-desktop
       simplex-chat-desktop
       soundconverter
@@ -167,7 +164,6 @@
       gnome-contacts
       gnome-maps
       gnome-music
-      gnome-photos
       gnome-software
       gnome-terminal
       gnome-tour
