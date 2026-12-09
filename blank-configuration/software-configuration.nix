@@ -116,6 +116,7 @@
       pkgsUnstable.nicotine-plus
       nodejs
       pkgsUnstable.obsidian
+      pkgsUnstable.omp
       pkgsUnstable.opencode
       pandoc
       # parsec-bin
