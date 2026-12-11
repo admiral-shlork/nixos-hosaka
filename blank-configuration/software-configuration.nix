@@ -57,6 +57,10 @@ in
     firefox.enable = true;
     chromium.enable = true;
     direnv.enable = true;
+    appimage = {
+      enable = true;
+      binfmt = true;
+    };
     steam = {
       enable = true;
       remotePlay.openFirewall = true;
