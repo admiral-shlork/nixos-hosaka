@@ -143,7 +143,7 @@ in
       pkgsUnstable.postman
       proton-vpn
       python3
-      pkgsUnstable.remmina
+      # pkgsUnstable.remmina
       signal-desktop
       simplex-chat-desktop
       soundconverter
@@ -178,7 +178,7 @@ in
       geary
       gedit
       gnome-calendar
-      gnome-connections
+      # gnome-connections
       gnome-console
       gnome-contacts
       gnome-maps
